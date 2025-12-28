@@ -1,0 +1,315 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "c6871c38f8244d372c4798a202a5ed74",
+    "packages": [
+        {
+            "name": "avik/canvas",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-canvas.git",
+                "reference": "03f2e085f4fdc012fd513cdead6474dcf8969e2b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-canvas/zipball/03f2e085f4fdc012fd513cdead6474dcf8969e2b",
+                "reference": "03f2e085f4fdc012fd513cdead6474dcf8969e2b",
+                "shasum": ""
+            },
+            "require": {
+                "avik/essence": "^1.0",
+                "avik/seed": "^1.0",
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Avik\\Canvas\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Minimal declarative PHP view layer for the Avik framework",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-canvas/issues",
+                "source": "https://github.com/aviyandev/avik-canvas/tree/v1.1.0"
+            },
+            "time": "2025-12-28T18:14:04+00:00"
+        },
+        {
+            "name": "avik/crate",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-crate.git",
+                "reference": "4d53a6b6d14aa6e3fcf3c252a00760b473707727"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-crate/zipball/4d53a6b6d14aa6e3fcf3c252a00760b473707727",
+                "reference": "4d53a6b6d14aa6e3fcf3c252a00760b473707727",
+                "shasum": ""
+            },
+            "require": {
+                "avik/seed": "^1.0",
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Avik\\Crate\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Dependency injection container for the Avik framework",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-crate/issues",
+                "source": "https://github.com/aviyandev/avik-crate/tree/v1.1.0"
+            },
+            "time": "2025-12-28T17:52:53+00:00"
+        },
+        {
+            "name": "avik/essence",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-essence.git",
+                "reference": "46ae3e6e00739164e9fc27b618b14f89c189ad93"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-essence/zipball/46ae3e6e00739164e9fc27b618b14f89c189ad93",
+                "reference": "46ae3e6e00739164e9fc27b618b14f89c189ad93",
+                "shasum": ""
+            },
+            "require": {
+                "avik/seed": "^1.0",
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/helpers.php"
+                ],
+                "psr-4": {
+                    "Avik\\Essence\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Core helpers, environment and configuration utilities for Avik",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-essence/issues",
+                "source": "https://github.com/aviyandev/avik-essence/tree/v1.1.0"
+            },
+            "time": "2025-12-28T17:32:20+00:00"
+        },
+        {
+            "name": "avik/flow",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-flow.git",
+                "reference": "315d8d0bafff34f00145908ffab415cd39ebdf13"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-flow/zipball/315d8d0bafff34f00145908ffab415cd39ebdf13",
+                "reference": "315d8d0bafff34f00145908ffab415cd39ebdf13",
+                "shasum": ""
+            },
+            "require": {
+                "avik/essence": "^1.0",
+                "avik/seed": "^1.0",
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Avik\\Flow\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "HTTP lifecycle engine for the Avik framework",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-flow/issues",
+                "source": "https://github.com/aviyandev/avik-flow/tree/v1.1.0"
+            },
+            "time": "2025-12-28T17:39:16+00:00"
+        },
+        {
+            "name": "avik/ignite",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-ignite.git",
+                "reference": "1ef721e25a7d0de6fb821c9965e99ee6b876750d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-ignite/zipball/1ef721e25a7d0de6fb821c9965e99ee6b876750d",
+                "reference": "1ef721e25a7d0de6fb821c9965e99ee6b876750d",
+                "shasum": ""
+            },
+            "require": {
+                "avik/canvas": "^1.0",
+                "avik/crate": "^1.0",
+                "avik/essence": "^1.0",
+                "avik/flow": "^1.0",
+                "avik/path": "^1.0",
+                "avik/seed": "^1.0",
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Avik\\Ignite\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Application bootstrap and assembly layer for the Avik framework",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-ignite/issues",
+                "source": "https://github.com/aviyandev/avik-ignite/tree/v1.1.0"
+            },
+            "time": "2025-12-28T18:23:35+00:00"
+        },
+        {
+            "name": "avik/path",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-path.git",
+                "reference": "7d039522ae386b9522048dd2a2d9c375019517ed"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-path/zipball/7d039522ae386b9522048dd2a2d9c375019517ed",
+                "reference": "7d039522ae386b9522048dd2a2d9c375019517ed",
+                "shasum": ""
+            },
+            "require": {
+                "avik/flow": "^1.0",
+                "avik/seed": "^1.0",
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Avik\\Path\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Routing engine for the Avik framework",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-path/issues",
+                "source": "https://github.com/aviyandev/avik-path/tree/v1.1.0"
+            },
+            "time": "2025-12-28T17:46:07+00:00"
+        },
+        {
+            "name": "avik/pulse",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-pulse.git",
+                "reference": "d4393bd75af5f100d7c1d67d5773aa32158d7e12"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-pulse/zipball/d4393bd75af5f100d7c1d67d5773aa32158d7e12",
+                "reference": "d4393bd75af5f100d7c1d67d5773aa32158d7e12",
+                "shasum": ""
+            },
+            "require": {
+                "avik/canvas": "^1.0",
+                "avik/crate": "^1.0",
+                "avik/flow": "^1.0",
+                "avik/ignite": "^1.0",
+                "avik/path": "^1.0",
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Avik\\Pulse\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "HTTP runtime and request lifecycle kernel for the Avik framework",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-pulse/issues",
+                "source": "https://github.com/aviyandev/avik-pulse/tree/v1.1.0"
+            },
+            "time": "2025-12-28T18:51:43+00:00"
+        },
+        {
+            "name": "avik/seed",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/aviyandev/avik-seed.git",
+                "reference": "25b8f3d3f7ef3ff8dae78fde68fc8f31a2ca2ef5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/aviyandev/avik-seed/zipball/25b8f3d3f7ef3ff8dae78fde68fc8f31a2ca2ef5",
+                "reference": "25b8f3d3f7ef3ff8dae78fde68fc8f31a2ca2ef5",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Avik\\Seed\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Core contracts for Avik framework",
+            "support": {
+                "issues": "https://github.com/aviyandev/avik-seed/issues",
+                "source": "https://github.com/aviyandev/avik-seed/tree/v1.1.0"
+            },
+            "time": "2025-12-28T17:19:07+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.1"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

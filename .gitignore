@@ -1,0 +1,9 @@
+/vendor
+/.env
+/storage/canvas/*
+!/storage/canvas/.gitignore
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
+publish.ps1
+publish.sh
