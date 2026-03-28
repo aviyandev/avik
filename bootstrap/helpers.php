@@ -1,12 +1,20 @@
 <?php
 
+declare(strict_types=1);
+
 use Avik\Ignite\Application;
 use Avik\Crate\Container;
 
 if (!function_exists('app')) {
-    function app(): Application
+    function app(?string $abstract = null): mixed
     {
-        return $GLOBALS['avik_app'];
+        $app = $GLOBALS['avik_app'] ?? null;
+
+        if (!$app) {
+            throw new RuntimeException('Application has not been bootstrapped yet.');
+        }
+
+        return $abstract ? $app->make($abstract) : $app;
     }
 }
 
@@ -24,9 +32,9 @@ if (!function_exists('base_path')) {
     }
 }
 
-if (!function_exists('env')) {
-    function env(string $key, mixed $default = null): mixed
+if (!function_exists('view')) {
+    function view(string $view, array $data = []): string
     {
-        return \Avik\Essence\Env\Env::get($key, $default);
+        return app('view')->make($view, $data)->render();
     }
 }

@@ -3,16 +3,15 @@
 namespace App\Controllers;
 
 use Avik\Flow\Http\Response;
-use Avik\Canvas\View\Factory;
 
 final class HomeController
 {
-    public function index(Factory $view): Response
+    public function index(): Response
     {
-        return new Response(
-            $view->make('home', [
-                'title' => 'Welcome to Avik'
-            ])->render()
+        return Response::make(
+            view('home', [
+                'title' => 'Welcome to Avik Framework'
+            ])
         );
     }
 }

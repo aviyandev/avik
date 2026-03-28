@@ -2,8 +2,8 @@
 
 return [
     'paths' => [
-        base_path('ui/views'),
+        base_path('resources/views'),
     ],
 
-    'compiled' => base_path(env('VIEW_COMPILED_PATH', 'storage/canvas')),
+    'compiled' => base_path('storage/framework/views'),
 ];

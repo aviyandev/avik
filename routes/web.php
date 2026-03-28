@@ -7,4 +7,4 @@ $router = new Router();
 
 $router->get('/', [HomeController::class, 'index']);
 
-return $router->routes(); // 🔴 THIS WAS MISSING / WRONG BEFORE
+return $router->routes();
